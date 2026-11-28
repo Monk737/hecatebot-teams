@@ -9,8 +9,8 @@ Guides a user from 'connect my account' to a working Composio toolkit connection
 
 ## When to Use
 
-- '连接我的 X / Twitter / 推特账号', 'connect my Gmail / Notion / LinkedIn / GitHub'.
-- '帮我连上这个应用', '授权一下', or an auth card/link that errors while connecting.
+- 'connect my X / Twitter account', 'connect my Gmail / Notion / LinkedIn / GitHub'.
+- 'connect this app for me', 'authorize it', or an auth card/link that errors while connecting.
 - Any request that needs a Composio toolkit the session has not connected yet.
 
 ## Procedure

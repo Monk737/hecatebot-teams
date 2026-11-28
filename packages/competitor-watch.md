@@ -70,7 +70,7 @@ routines:
     name: Monday competitor brief
     agent: watcher
     prompt: Review the approved public competitor sources for material changes since the last completed brief. Record the source, observation date, evidence, change type, and confidence. Ignore cosmetic or unverifiable differences. Ask for a competitor list if none is configured. Do not log in, bypass access controls, or collect personal data.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 08:30

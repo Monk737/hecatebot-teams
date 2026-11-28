@@ -197,7 +197,7 @@ export function packageV1(folder) {
     return { key: room.key, name: room.name, members: room.members, bulletin: typeof room.bulletin === "string" ? room.bulletin : "", defaultResponder };
   });
   const routines = (Array.isArray(meta.routines) ? meta.routines : []).filter((routine) => routine?.room === undefined && keys.has(routine?.agent)
-    && text(routine.key, 64) && text(routine.name, 80) && text(routine.prompt, 20_000) && ["maus", "cloud"].includes(routine.runOn)
+    && text(routine.key, 64) && text(routine.name, 80) && text(routine.prompt, 20_000) && ["hecate", "cloud"].includes(routine.runOn)
     && Number.isInteger(routine.durationMinutes) && routine.durationMinutes >= 5 && routine.durationMinutes <= 240
     && ((routine.schedule?.type === "daily" && /^([01]\d|2[0-3]):[0-5]\d$/.test(routine.schedule.time ?? "") && Array.isArray(routine.schedule.weekdays) && routine.schedule.weekdays.length)
       || (routine.schedule?.type === "once" && Number.isInteger(routine.schedule.at))))
@@ -271,7 +271,7 @@ export function manifestV1(folder) {
 }
 
 /** Credits that name nobody: what Hecate Bot wrote before its "Published by" field, and the community's own. */
-const NOBODY = new Set(["community", "hecatebot community", "hecatebot user", "hecatebot user", "a hecatebot user", "community contributor", "hecatebot 用户"]);
+const NOBODY = new Set(["community", "hecatebot community", "hecatebot user", "hecatebot user", "a hecatebot user", "community contributor"]);
 
 /** The folder's "Published by" (`author.name`) for the gallery; none when it names nobody. */
 export function catalogAuthor(folder) {

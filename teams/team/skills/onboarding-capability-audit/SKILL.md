@@ -9,7 +9,7 @@ Turns 'let's get to know each other' into a concrete picture of what the person 
 
 ## When to Use
 
-- '先认识一下', '了解我最近在关注什么', '我的工作里有哪些事可以交给你'.
+- 'let us get to know each other first', 'learn what I have been following lately', 'what parts of my work can I hand to you'.
 - 'look at my connected apps and tell me what you can do for me', 'what should I hand off to you'.
 - A new user asks for a prioritised plan of what to delegate, ranked by time saved.
 - The person asks what they have connected or what recent activity you can see.

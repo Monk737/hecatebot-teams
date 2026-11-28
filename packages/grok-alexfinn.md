@@ -87,7 +87,7 @@ routines:
     name: Morning inbox sweep
     agent: sift
     prompt: Sweep only the designated business inbox for new mail since the last sweep. Triage into sponsorship inquiry, other business inquiry, or ignore, with sender, company, domain, date, and quoted ask for each. Hand candidates to Vouch for a legitimacy verdict and to Broker for drafts where the verdict is legit and the rate card applies. Return one digest with verdicts, evidence, and drafts awaiting approval. Do not send, reply to, archive, delete, or label anything.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: "08:00"

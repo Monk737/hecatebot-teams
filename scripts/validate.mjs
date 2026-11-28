@@ -220,7 +220,7 @@ function validatePackage(path, slug, expectedMembers) {
     if (!text(routine?.name, 80) || !text(routine?.prompt, 20_000) || !agentKeys.has(routine?.agent)) {
       fail(`${at} is invalid`);
     }
-    if (!['maus', 'cloud'].includes(routine?.runOn) || routine?.enabledAfterInstall !== false) {
+    if (!['hecate', 'cloud'].includes(routine?.runOn) || routine?.enabledAfterInstall !== false) {
       fail(`${at} must be disabled after install and use a supported runtime`);
     }
     const schedule = routine?.schedule;

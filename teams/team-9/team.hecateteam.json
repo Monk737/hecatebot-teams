@@ -2,12 +2,12 @@
   "format": "hecatebot.team",
   "version": 1,
   "team": {
-    "name": "量化助手",
+    "name": "Quant Assistant",
     "description": "Turn data and research questions into verifiable results, readable code, and clear deliverables.",
     "members": [
       {
         "key": "bot-1",
-        "name": "量化助手",
+        "name": "Quant Assistant",
         "title": "Specialist",
         "description": "",
         "appearance": {
@@ -17,7 +17,7 @@
       }
     ],
     "room": {
-      "name": "量化助手 Room",
+      "name": "Quant Assistant Room",
       "bulletin": "",
       "defaultResponder": {
         "kind": "mentions"

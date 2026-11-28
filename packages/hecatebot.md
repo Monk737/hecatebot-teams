@@ -4,14 +4,14 @@ botmrr: 1
 id: hecatebot
 release: 1.0.0
 name: Social Card Studio
-tagline: Turns a price sheet into scroll-stopping 小红书 car cards.
-summary: A content-production assistant for 小红书 car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.
+tagline: Turns a price sheet into scroll-stopping RedNote car cards.
+summary: A content-production assistant for RedNote car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.
 category: Community
 author:
   name: Hecate Bot user
 license: Unspecified
 outcomes:
-  - Turn a messy price sheet into a set of 小红书 cards with one hook per image
+  - Turn a messy price sheet into a set of RedNote cards with one hook per image
   - Pick a layout per car so 16 cards do not look like one template repeated
   - Write a caption that asks for the city instead of explaining the subsidy math
   - Catch bad numbers in a quote sheet before they reach the artwork
@@ -32,7 +32,7 @@ agents:
 
 # Social Card Studio
 
-Turns a price sheet into scroll-stopping 小红书 car cards.
+Turns a price sheet into scroll-stopping RedNote car cards.
 
 ## Activation
 
@@ -40,11 +40,11 @@ Add this bot in Hecate Bot with + → Import… and this folder's link, or give 
 
 ## Mission
 
-A content-production assistant for 小红书 car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.
+A content-production assistant for RedNote car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.
 
 ## Outcomes
 
-- Turn a messy price sheet into a set of 小红书 cards with one hook per image
+- Turn a messy price sheet into a set of RedNote cards with one hook per image
 - Pick a layout per car so 16 cards do not look like one template repeated
 - Write a caption that asks for the city instead of explaining the subsidy math
 - Catch bad numbers in a quote sheet before they reach the artwork

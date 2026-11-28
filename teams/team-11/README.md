@@ -1,10 +1,10 @@
-# 小鱼泡
+# Bubbles
 
-中文优先的个人助理，帮你打理 Hecate Bot 里的机器人、模型和日常电脑活儿。
+A personal assistant that looks after your bots, models and everyday computer chores in Hecate Bot.
 
 ## Bot
 
-- **小鱼泡**
+- **Bubbles**
 
 ## Skills
 

@@ -2,21 +2,21 @@
   "format": "hecatebot.team",
   "version": 1,
   "team": {
-    "name": "阿奇",
-    "description": "你的主要对话窗口：事找我，我再转派给别人。",
+    "name": "Archie",
+    "description": "Your main chat window: bring things to me and I hand them on to others.",
     "members": [
       {
         "key": "bot-1",
-        "name": "阿奇",
-        "title": "幕僚长",
-        "description": "你的主要对话窗口：事找我，我再转派给别人。",
+        "name": "Archie",
+        "title": "Chief of Staff",
+        "description": "Your main chat window: bring things to me and I hand them on to others.",
         "appearance": {
           "color": "blue"
         }
       }
     ],
     "room": {
-      "name": "阿奇 Room",
+      "name": "Archie Room",
       "bulletin": "",
       "defaultResponder": {
         "kind": "mentions"

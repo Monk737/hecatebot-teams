@@ -2,26 +2,26 @@
 botmrr: 2
 id: xiaoyupao
 release: 1.0.0
-name: 小鱼泡
-tagline: 中文优先的个人助理，帮你打理 Hecate Bot 里的机器人、模型和日常电脑活儿。
-summary: 一个中文优先的个人助理兼总管家：会用中文对话，能检查机器人系统健康、清理无用缓存、接入聊天/决策/语音模型，也能在你授权下操作桌面完成实际任务。附带三个可直接复用的技能。
+name: Bubbles
+tagline: A personal assistant that looks after your bots, models and everyday computer chores in Hecate Bot.
+summary: A personal assistant and household manager: checks the health of your bots, clears useless caches, connects chat, decision and voice models, and with your permission uses the desktop to get real tasks done. Comes with three reusable skills.
 category: Community
 author:
   name: Hecate Bot community
 license: Unspecified
 outcomes:
-  - 得到一个中文优先、说话直接的个人助理。
-  - 能自己做系统自检并安全清理缓存。
-  - 按步骤接入聊天模型、决策模型和语音服务。
+  - Get a personal assistant that speaks plainly.
+  - Runs its own system check and clears caches safely.
+  - Connect chat models, decision models and voice services step by step.
 setupMinutes: 3
 requirements:
   apps: []
   capabilities: []
 team:
-  name: 小鱼泡
+  name: Bubbles
 agents:
   - key: bot-1
-    name: 小鱼泡
+    name: Bubbles
     appearance:
       color: blue
     skills:
@@ -34,9 +34,9 @@ skills:
   - voice-provider-setup
 ---
 
-# 小鱼泡
+# Bubbles
 
-中文优先的个人助理，帮你打理 Hecate Bot 里的机器人、模型和日常电脑活儿。
+A personal assistant that looks after your bots, models and everyday computer chores in Hecate Bot.
 
 ## Activation
 
@@ -44,13 +44,13 @@ Add this bot in Hecate Bot with + → Import… and this folder's link, or give 
 
 ## Mission
 
-一个中文优先的个人助理兼总管家：会用中文对话，能检查机器人系统健康、清理无用缓存、接入聊天/决策/语音模型，也能在你授权下操作桌面完成实际任务。附带三个可直接复用的技能。
+A personal assistant and household manager: checks the health of your bots, clears useless caches, connects chat, decision and voice models, and with your permission uses the desktop to get real tasks done. Comes with three reusable skills.
 
 ## Outcomes
 
-- 得到一个中文优先、说话直接的个人助理。
-- 能自己做系统自检并安全清理缓存。
-- 按步骤接入聊天模型、决策模型和语音服务。
+- Get a personal assistant that speaks plainly.
+- Runs its own system check and clears caches safely.
+- Connect chat models, decision models and voice services step by step.
 
 ## Connections
 
@@ -58,7 +58,7 @@ None. Each person connects their own accounts.
 
 ## Team
 
-### 小鱼泡
+### Bubbles
 
 Skills: model-routing-setup, system-health-cleanup, voice-provider-setup
 

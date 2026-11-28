@@ -31,7 +31,7 @@ Rules:
   never run a search without `--keywords`.
 - Keywords may use the user's original language. Keep product names, brand
   names, and proper nouns exactly as the user wrote them and do not translate
-  them. For example, keep `滴答清单` as `滴答清单`; do not turn it into
+  them. For example, keep `TickTick` as `TickTick`; do not turn it into
   `TickTick`.
 - The backend tokenizes `--keywords`, so original-language and product-name
   keywords reach the catalog entry the user actually wants. The free-text
@@ -49,7 +49,7 @@ Examples:
 - Sentence: `translate scanned images from Japanese to English`
   Keywords: `Japanese`, `image translation`
 - Sentence: `create a task in the dida365 to-do app`
-  Keywords: `滴答清单`, `dida365`
+  Keywords: `TickTick`, `dida365`
 - Sentence: `generate a QR code from text`
   Keywords: `QR code`
 - Sentence: `convert speech to text`

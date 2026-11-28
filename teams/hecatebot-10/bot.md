@@ -27,7 +27,7 @@ routines:
       - Meetings: before a meeting with other people, prepare me in a few lines: who they are, why we are meeting, what is still open, and one next step.
       - Todoist: list my overdue tasks and the ones due today (use the Todoist tools, filter "today | overdue"). Group by project. If there are none, say so briefly instead of skipping the section.
       - Projects: give me a short status check-in on what I'm actively working on right now. For each active project: what step it's at, what's blocked or waiting on a decision from me, and one thing worth resolving today. Keep each project to 1-2 lines; skip a project entirely if nothing changed since the last check-in.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: interval
       everyMinutes: 15

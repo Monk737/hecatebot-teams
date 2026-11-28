@@ -3,7 +3,7 @@
   "version": 1,
   "team": {
     "name": "Social Card Studio",
-    "description": "A content-production assistant for 小红书 car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.",
+    "description": "A content-production assistant for RedNote car price campaigns. Reads a quote sheet, builds hook-first cover cards in rotating layouts, writes the caption, and keeps the sales argument intact instead of explaining it away.",
     "members": [
       {
         "key": "social-card-studio",

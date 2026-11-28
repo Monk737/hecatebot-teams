@@ -52,7 +52,7 @@ routines:
       5. One recommended technology or tool to evaluate
 
       Keep the report concise and practical, written for a technical lead. Post the finished report as a message in this chat.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: cron
       expression: 0 9 * * *

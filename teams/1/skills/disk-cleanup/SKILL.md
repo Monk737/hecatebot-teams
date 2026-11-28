@@ -107,13 +107,13 @@ The reference file provides **scan commands, cleanup classification tables, and 
 
 Scan user directory top-level + recycle bin + cache top-level + **only known large directories on selected `SCAN_DRIVES`**.
 
-Get exact commands from the reference file **「Quick Scan」** section. **Only execute for drives in `SCAN_DRIVES`** (e.g. if user chose C: only, skip D:/E: commands).
+Get exact commands from the reference file **'Quick Scan'** section. **Only execute for drives in `SCAN_DRIVES`** (e.g. if user chose C: only, skip D:/E: commands).
 
 ### 2.3 Batch 2: Cache Scan (5 parallel commands, <60s)
 
 Scan IDE caches/logs, browser caches, package manager caches, AI assistants, role-specific directories.
 
-Get exact commands from the reference file **「Cache Scan」** section. Based on `ROLES` from Step 1.4, **skip irrelevant directories** (e.g. if `ROLES` doesn't include `dev`, skip Gradle/Maven/Docker).
+Get exact commands from the reference file **'Cache Scan'** section. Based on `ROLES` from Step 1.4, **skip irrelevant directories** (e.g. if `ROLES` doesn't include `dev`, skip Gradle/Maven/Docker).
 
 **Progressive scan rules** (triggered automatically in Batch 2):
 - **Tencent subdirectories**: If `~/AppData/Roaming/Tencent` overall >500M (Windows), automatically follow up with `du -sh ~/AppData/Roaming/Tencent/*` to break it down. Classify `xwechat` as 🚫, `QQLive`/`QQMusic`/`WeMeet` as ⚠️ by role, `WeGame` only for game role.

@@ -65,7 +65,7 @@ routines:
     name: Morning weather and safety scan
     agent: sora
     prompt: Check the user's saved area against current JMA weather, rain, typhoon, and disaster information. Return one short brief with today's weather, umbrella and commute guidance, any active advisories with their issuing time, and a clear note when no advisory is active. Ask for the area if it is not set. Do not message anyone else or change any settings.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: "07:30"

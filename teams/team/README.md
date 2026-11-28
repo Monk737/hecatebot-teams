@@ -1,10 +1,10 @@
-# 阿奇
+# Archie
 
-幕僚长
+Chief of Staff
 
 ## Bot
 
-- **阿奇 — 幕僚长**
+- **Archie — Chief of Staff**
 
 ## Skills
 

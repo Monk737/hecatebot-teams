@@ -96,7 +96,7 @@ routines:
     name: Weekly experiment review
     agent: lens
     prompt: Review the current campaign experiments using only available evidence. Restate each hypothesis and decision threshold, flag tracking or sample-quality problems, and recommend stop, iterate, scale, or gather more data. Give every next action an owner and date. Do not infer results from missing data.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 15:00

@@ -402,32 +402,6 @@
       ]
     },
     {
-      "slug": "atlas",
-      "name": "Atlas",
-      "summary": "AI Agent 导师（带学员从前端转成全栈 AI Agent 工程师）",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/atlas.md",
-      "manifest": "teams/atlas/team.hecateteam.json",
-      "readme": "teams/atlas/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/atlas",
-      "kind": "bot",
-      "main": "teams/atlas/bot.md",
-      "avatars": [
-        {
-          "key": "atlas",
-          "name": "Atlas",
-          "color": "orange"
-        }
-      ]
-    },
-    {
       "slug": "base-dev",
       "name": "BASE - DEV",
       "summary": "Especialista em Anúncios de Alta Conversão (Basefy)",
@@ -480,33 +454,6 @@
       ]
     },
     {
-      "slug": "ceo",
-      "name": "Ceo",
-      "summary": "個人 AI 幕僚長",
-      "category": "Community",
-      "outcome": "提供可自行設定目標與日常節奏的個人 AI 幕僚長。",
-      "setupMinutes": 2,
-      "package": "packages/ceo.md",
-      "manifest": "teams/ceo/team.hecateteam.json",
-      "readme": "teams/ceo/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/ceo",
-      "kind": "bot",
-      "main": "teams/ceo/bot.md",
-      "avatars": [
-        {
-          "key": "ceo",
-          "name": "Ceo",
-          "color": "orange",
-          "mascotBody": "shield"
-        }
-      ]
-    },
-    {
       "slug": "clicky",
       "name": "Clicky",
       "summary": "A practical personal assistant for Hecate Bot.",
@@ -537,7 +484,7 @@
     {
       "slug": "colin",
       "name": "Colin",
-      "summary": "软件开发助手",
+      "summary": "Software Development Assistant",
       "category": "Community",
       "outcome": "Recreate this team without copying chat history or private settings.",
       "setupMinutes": 2,
@@ -659,7 +606,7 @@
     {
       "slug": "gemini",
       "name": "Gemini",
-      "summary": "通用智能助手",
+      "summary": "General Assistant",
       "category": "Community",
       "outcome": "Recreate this team without copying chat history or private settings.",
       "setupMinutes": 2,
@@ -963,44 +910,11 @@
       ]
     },
     {
-      "slug": "maus",
-      "name": "Maus包工头主管",
-      "summary": "A portable Hecate Bot team with 1 bot.",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/hecate.md",
-      "manifest": "teams/maus/team.hecateteam.json",
-      "readme": "teams/maus/README.md",
-      "members": 1,
-      "skills": [
-        "teams/maus/skills/browser-skill/SKILL.md",
-        "teams/maus/skills/ego-browser/SKILL.md",
-        "teams/maus/skills/xianyu-customer-reply-sop/SKILL.md",
-        "teams/maus/skills/xianyu-listing-creation/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/maus",
-      "kind": "bot",
-      "main": "teams/maus/bot.md",
-      "avatars": [
-        {
-          "key": "maus",
-          "name": "Maus包工头主管",
-          "color": "coral",
-          "mascotBody": "cat",
-          "mascotExpression": "happy"
-        }
-      ]
-    },
-    {
       "slug": "hecatebot",
       "name": "Social Card Studio",
-      "summary": "Turns a price sheet into scroll-stopping 小红书 car cards.",
+      "summary": "Turns a price sheet into scroll-stopping RedNote car cards.",
       "category": "Community",
-      "outcome": "Turn a messy price sheet into a set of 小红书 cards with one hook per image",
+      "outcome": "Turn a messy price sheet into a set of RedNote cards with one hook per image",
       "setupMinutes": 10,
       "package": "packages/hecatebot.md",
       "manifest": "teams/hecatebot/team.hecateteam.json",
@@ -1297,63 +1211,6 @@
       ]
     },
     {
-      "slug": "odyeeey",
-      "name": "Odyeeey",
-      "summary": "首席参谋长 · 统筹分派与收口",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/odyeeey.md",
-      "manifest": "teams/odyeeey/team.hecateteam.json",
-      "readme": "teams/odyeeey/README.md",
-      "members": 1,
-      "skills": [
-        "teams/odyeeey/skills/acceptance-environment-readiness/SKILL.md",
-        "teams/odyeeey/skills/agent-reach/SKILL.md",
-        "teams/odyeeey/skills/agent-team-bot-provisioning/SKILL.md",
-        "teams/odyeeey/skills/agent-work-order-dispatch/SKILL.md",
-        "teams/odyeeey/skills/agui-run-card-lifecycle/SKILL.md",
-        "teams/odyeeey/skills/brandkit/SKILL.md",
-        "teams/odyeeey/skills/bridge-account-harness-routing/SKILL.md",
-        "teams/odyeeey/skills/caveman/SKILL.md",
-        "teams/odyeeey/skills/caveman-commit/SKILL.md",
-        "teams/odyeeey/skills/caveman-compress/SKILL.md",
-        "teams/odyeeey/skills/caveman-help/SKILL.md",
-        "teams/odyeeey/skills/caveman-review/SKILL.md",
-        "teams/odyeeey/skills/caveman-stats/SKILL.md",
-        "teams/odyeeey/skills/cli-creator/SKILL.md",
-        "teams/odyeeey/skills/computer-use/SKILL.md",
-        "teams/odyeeey/skills/convert-documents-to-markdown/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-autopilot/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-caveman/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-goal/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-lazy/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-loop/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-review/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-setup/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-super/SKILL.md",
-        "teams/odyeeey/skills/cxssboot-team/SKILL.md",
-        "teams/odyeeey/skills/design-standard-and-review-gate/SKILL.md",
-        "teams/odyeeey/skills/design-taste-frontend/SKILL.md",
-        "teams/odyeeey/skills/design-taste-frontend-v1/SKILL.md",
-        "teams/odyeeey/skills/diagnose/SKILL.md",
-        "teams/odyeeey/skills/ego-browser/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/odyeeey",
-      "kind": "bot",
-      "main": "teams/odyeeey/bot.md",
-      "avatars": [
-        {
-          "key": "odyeeey",
-          "name": "Odyeeey",
-          "color": "chrome"
-        }
-      ]
-    },
-    {
       "slug": "petsourcingexpert",
       "name": "PetSourcingExpert",
       "summary": "Pet Food and Product Sourcing Specialist",
@@ -1603,37 +1460,6 @@
       ]
     },
     {
-      "slug": "sm",
-      "name": "SM",
-      "summary": "用 Scrum 协调后端研发与接口交付。",
-      "category": "Community",
-      "outcome": "形成有明确验收条件的需求分析和访谈记录。",
-      "setupMinutes": 5,
-      "package": "packages/sm.md",
-      "manifest": "teams/sm/team.hecateteam.json",
-      "readme": "teams/sm/README.md",
-      "members": 1,
-      "skills": [
-        "teams/sm/skills/browser-business-navigation/SKILL.md",
-        "teams/sm/skills/project-purpose-review/SKILL.md",
-        "teams/sm/skills/wt-dev/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/sm",
-      "kind": "bot",
-      "main": "teams/sm/bot.md",
-      "avatars": [
-        {
-          "key": "sm",
-          "name": "SM",
-          "color": "chrome",
-          "mascotBody": "cursor"
-        }
-      ]
-    },
-    {
       "slug": "social-design-studio",
       "name": "Social Design Studio",
       "summary": "Chuyên gia thiết kế ấn phẩm mạng xã hội",
@@ -1717,8 +1543,8 @@
     },
     {
       "slug": "team",
-      "name": "阿奇",
-      "summary": "幕僚长",
+      "name": "Archie",
+      "summary": "Chief of Staff",
       "category": "Community",
       "outcome": "Recreate this team without copying chat history or private settings.",
       "setupMinutes": 2,
@@ -1744,62 +1570,18 @@
       "avatars": [
         {
           "key": "bot-1",
-          "name": "阿奇",
+          "name": "Archie",
           "color": "blue",
           "mascotBody": "ghost"
         }
       ]
     },
     {
-      "slug": "team-10",
-      "name": "数据研发部",
-      "summary": "A department shared from Hecate Bot.",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-10.md",
-      "manifest": "teams/team-10/team.hecateteam.json",
-      "readme": "teams/team-10/README.md",
-      "members": 2,
-      "skills": [
-        "teams/team-10/skills/ai-usage-metering-modeling/SKILL.md",
-        "teams/team-10/skills/bi-dashboard-delivery-sop/SKILL.md"
-      ],
-      "requires": {
-        "apps": [
-          "Zhijing",
-          "Agent-share",
-          "Ai-rca",
-          "Weknora-public",
-          "Dbx",
-          "Schema-studio",
-          "Laya",
-          "Bi"
-        ]
-      },
-      "folder": "teams/team-10",
-      "kind": "department",
-      "main": "teams/team-10/team.md",
-      "avatars": [
-        {
-          "key": "flink",
-          "name": "Flink数据清洗工程师",
-          "color": "teal"
-        },
-        {
-          "key": "bi",
-          "name": "BI数据工程师",
-          "color": "blue",
-          "mascotBody": "squircle"
-        }
-      ]
-    },
-    {
       "slug": "team-11",
-      "name": "小鱼泡",
-      "summary": "中文优先的个人助理，帮你打理 Hecate Bot 里的机器人、模型和日常电脑活儿。",
+      "name": "Bubbles",
+      "summary": "A personal assistant that looks after your bots, models and everyday computer chores in Hecate Bot.",
       "category": "Community",
-      "outcome": "得到一个中文优先、说话直接的个人助理。",
+      "outcome": "Get a personal assistant that speaks plainly.",
       "setupMinutes": 3,
       "package": "packages/team-11.md",
       "manifest": "teams/team-11/team.hecateteam.json",
@@ -1819,35 +1601,8 @@
       "avatars": [
         {
           "key": "bot-1",
-          "name": "小鱼泡",
+          "name": "Bubbles",
           "color": "blue"
-        }
-      ]
-    },
-    {
-      "slug": "team-12",
-      "name": "论文助手",
-      "summary": "学术写作助手：从选题到定稿，逐节推进论文。",
-      "category": "Community",
-      "outcome": "把模糊的选题收窄成可写的研究问题和章节骨架。",
-      "setupMinutes": 3,
-      "package": "packages/team-12.md",
-      "manifest": "teams/team-12/team.hecateteam.json",
-      "readme": "teams/team-12/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-12",
-      "kind": "bot",
-      "main": "teams/team-12/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "论文助手",
-          "color": "red",
-          "mascotBody": "cursor"
         }
       ]
     },
@@ -1874,310 +1629,6 @@
           "key": "bot-1",
           "name": "قائد سلسلة الكتب",
           "color": "yellow"
-        }
-      ]
-    },
-    {
-      "slug": "team-14",
-      "name": "办公助理",
-      "summary": "Excel/PPT/Word 文档处理",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-14.md",
-      "manifest": "teams/team-14/team.hecateteam.json",
-      "readme": "teams/team-14/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-14",
-      "kind": "bot",
-      "main": "teams/team-14/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "办公助理",
-          "color": "purple"
-        }
-      ]
-    },
-    {
-      "slug": "team-15",
-      "name": "数据分析团队",
-      "summary": "A department shared from Hecate Bot.",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 3,
-      "package": "packages/team-15.md",
-      "manifest": "teams/team-15/team.hecateteam.json",
-      "readme": "teams/team-15/README.md",
-      "members": 3,
-      "skills": [],
-      "requires": {
-        "apps": [
-          "Context7",
-          "Playwright"
-        ]
-      },
-      "folder": "teams/team-15",
-      "kind": "department",
-      "main": "teams/team-15/team.md",
-      "avatars": [
-        {
-          "key": "sage",
-          "name": "Sage（风险分析）",
-          "color": "coral"
-        },
-        {
-          "key": "orion",
-          "name": "Orion（数据质量）",
-          "color": "teal"
-        },
-        {
-          "key": "vega",
-          "name": "Vega（决策负责人）",
-          "color": "yellow"
-        }
-      ]
-    },
-    {
-      "slug": "team-16",
-      "name": "宰相",
-      "summary": "接管一切",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-16.md",
-      "manifest": "teams/team-16/team.hecateteam.json",
-      "readme": "teams/team-16/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-16",
-      "kind": "bot",
-      "main": "teams/team-16/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "宰相",
-          "color": "chrome",
-          "mascotBody": "monster"
-        }
-      ]
-    },
-    {
-      "slug": "team-17",
-      "name": "软件制作",
-      "summary": "A department shared from Hecate Bot.",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 8,
-      "package": "packages/team-17.md",
-      "manifest": "teams/team-17/team.hecateteam.json",
-      "readme": "teams/team-17/README.md",
-      "members": 8,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-17",
-      "kind": "department",
-      "main": "teams/team-17/team.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "测试员",
-          "color": "teal",
-          "mascotBody": "obj-camera"
-        },
-        {
-          "key": "bot-2",
-          "name": "疑难专家",
-          "color": "yellow",
-          "mascotBody": "vampire"
-        },
-        {
-          "key": "bot-3",
-          "name": "运维员",
-          "color": "pink",
-          "mascotBody": "obj-controller"
-        },
-        {
-          "key": "bot-4",
-          "name": "复杂代码员",
-          "color": "cyan",
-          "mascotBody": "monster"
-        },
-        {
-          "key": "bot-5",
-          "name": "代码员",
-          "color": "yellow",
-          "mascotBody": "monster"
-        },
-        {
-          "key": "pm",
-          "name": "软件 PM",
-          "color": "pink",
-          "mascotBody": "star"
-        },
-        {
-          "key": "bot-7",
-          "name": "审查员",
-          "color": "blue",
-          "mascotBody": "blob"
-        },
-        {
-          "key": "bot-8",
-          "name": "总工",
-          "color": "purple",
-          "mascotBody": "monster"
-        }
-      ]
-    },
-    {
-      "slug": "team-18",
-      "name": "总指挥",
-      "summary": "总指挥",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-18.md",
-      "manifest": "teams/team-18/team.hecateteam.json",
-      "readme": "teams/team-18/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-18",
-      "kind": "bot",
-      "main": "teams/team-18/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "总指挥",
-          "color": "chrome",
-          "mascotBody": "laddu"
-        }
-      ]
-    },
-    {
-      "slug": "team-2",
-      "name": "落地官",
-      "summary": "执行落地助理",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-2.md",
-      "manifest": "teams/team-2/team.hecateteam.json",
-      "readme": "teams/team-2/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-2",
-      "kind": "bot",
-      "main": "teams/team-2/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "落地官",
-          "color": "pink",
-          "mascotBody": "chakri",
-          "mascotExpression": "curious"
-        }
-      ]
-    },
-    {
-      "slug": "team-3",
-      "name": "视频制作专家",
-      "summary": "从口播稿到竖屏视频与可编辑草稿",
-      "category": "Community",
-      "outcome": "先交付可审阅的口播稿，确认后再制作视频。",
-      "setupMinutes": 10,
-      "package": "packages/team-3.md",
-      "manifest": "teams/team-3/team.hecateteam.json",
-      "readme": "teams/team-3/README.md",
-      "members": 1,
-      "skills": [
-        "teams/team-3/skills/rea-video/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-3",
-      "kind": "bot",
-      "main": "teams/team-3/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "视频制作专家",
-          "color": "orange",
-          "mascotBody": "pumpkin",
-          "mascotExpression": "proud"
-        }
-      ]
-    },
-    {
-      "slug": "team-4",
-      "name": "董事长",
-      "summary": "替你排期、分派、验收的幕僚长：把杂事和团队管起来，只把结论交给你。",
-      "category": "Productivity",
-      "outcome": "每天一页优先级清单：先做什么、为什么、什么在等你拍板。",
-      "setupMinutes": 10,
-      "package": "packages/team-4.md",
-      "manifest": "teams/team-4/team.hecateteam.json",
-      "readme": "teams/team-4/README.md",
-      "members": 1,
-      "skills": [
-        "teams/team-4/skills/chief-of-staff-playbook/SKILL.md",
-        "teams/team-4/skills/chief-of-staff-rhythm/SKILL.md",
-        "teams/team-4/skills/coordinate-and-audit-bots/SKILL.md",
-        "teams/team-4/skills/hecatebot-engine-check/SKILL.md",
-        "teams/team-4/skills/record-and-replay-desktop/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-4",
-      "kind": "bot",
-      "main": "teams/team-4/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "董事长",
-          "color": "chrome"
-        }
-      ]
-    },
-    {
-      "slug": "team-5",
-      "name": "小测",
-      "summary": "SmartBI 报表测试（V10/V11 对比 / 回归 / 问题记录）",
-      "category": "Community",
-      "outcome": "给任意团队一个只读的报表对比测试助手，从测试范围到问题清单都能交得出去。",
-      "setupMinutes": 2,
-      "package": "packages/team-5.md",
-      "manifest": "teams/team-5/team.hecateteam.json",
-      "readme": "teams/team-5/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-5",
-      "kind": "bot",
-      "main": "teams/team-5/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "小测",
-          "color": "orange"
         }
       ]
     },
@@ -2210,60 +1661,8 @@
       ]
     },
     {
-      "slug": "team-7",
-      "name": "投资数据专员",
-      "summary": "A股数据采集、更新与存储",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-7.md",
-      "manifest": "teams/team-7/team.hecateteam.json",
-      "readme": "teams/team-7/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-7",
-      "kind": "bot",
-      "main": "teams/team-7/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "投资数据专员",
-          "color": "green"
-        }
-      ]
-    },
-    {
-      "slug": "team-8",
-      "name": "知源",
-      "summary": "AI 知识库专家",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/team-8.md",
-      "manifest": "teams/team-8/team.hecateteam.json",
-      "readme": "teams/team-8/README.md",
-      "members": 1,
-      "skills": [],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/team-8",
-      "kind": "bot",
-      "main": "teams/team-8/bot.md",
-      "avatars": [
-        {
-          "key": "bot-1",
-          "name": "知源",
-          "color": "cyan"
-        }
-      ]
-    },
-    {
       "slug": "team-9",
-      "name": "量化助手",
+      "name": "Quant Assistant",
       "summary": "A practical assistant for quantitative analysis, research, and reproducible technical work.",
       "category": "Community",
       "outcome": "Turn data and research questions into verifiable results, readable code, and clear deliverables.",
@@ -2288,7 +1687,7 @@
       "avatars": [
         {
           "key": "bot-1",
-          "name": "量化助手",
+          "name": "Quant Assistant",
           "color": "yellow",
           "mascotBody": "pumpkin",
           "mascotExpression": "curious"
@@ -2334,48 +1733,6 @@
           "key": "finisher",
           "name": "Motion & Brand Finisher",
           "color": "orange"
-        }
-      ]
-    },
-    {
-      "slug": "ziggy",
-      "name": "Ziggy",
-      "summary": "A bot shared from Hecate Bot.",
-      "category": "Community",
-      "outcome": "Recreate this team without copying chat history or private settings.",
-      "setupMinutes": 2,
-      "package": "packages/ziggy.md",
-      "manifest": "teams/ziggy/team.hecateteam.json",
-      "readme": "teams/ziggy/README.md",
-      "members": 1,
-      "skills": [
-        "teams/ziggy/skills/destoon-prototype/SKILL.md",
-        "teams/ziggy/skills/destoon-template-convert/SKILL.md",
-        "teams/ziggy/skills/find-skills/SKILL.md",
-        "teams/ziggy/skills/modura-ui/SKILL.md",
-        "teams/ziggy/skills/mycms-engineer/SKILL.md",
-        "teams/ziggy/skills/mycms-preset/SKILL.md",
-        "teams/ziggy/skills/mycms-prototype/SKILL.md",
-        "teams/ziggy/skills/mycms-template-convert/SKILL.md",
-        "teams/ziggy/skills/mycms-template-dev/SKILL.md",
-        "teams/ziggy/skills/openspec-apply-change/SKILL.md",
-        "teams/ziggy/skills/openspec-archive-change/SKILL.md",
-        "teams/ziggy/skills/openspec-explore/SKILL.md",
-        "teams/ziggy/skills/openspec-propose/SKILL.md",
-        "teams/ziggy/skills/xampp-index/SKILL.md"
-      ],
-      "requires": {
-        "apps": []
-      },
-      "folder": "teams/ziggy",
-      "kind": "bot",
-      "main": "teams/ziggy/bot.md",
-      "avatars": [
-        {
-          "key": "ziggy",
-          "name": "Ziggy",
-          "color": "blue",
-          "mascotBody": "cursor"
         }
       ]
     }

@@ -58,7 +58,7 @@ export interface BotPackage {
     name: string;
     agent: string;
     prompt: string;
-    runOn: "maus" | "cloud";
+    runOn: "hecate" | "cloud";
     schedule:
       | { type: "once"; at: number }
       | { type: "daily"; time: string; weekdays: number[] };

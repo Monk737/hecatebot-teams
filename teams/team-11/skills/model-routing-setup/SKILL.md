@@ -9,12 +9,12 @@ Walks a user through pointing Hecate Bot's non-chat models (decision/judgment mo
 
 ## When to Use
 
-- "How do I connect the decision model?" / "决策模型如何接入"
+- "How do I connect the decision model?"
 - "Which model decides who answers in a room?"
 - "Where do I put my OpenRouter key?"
 - "How do I change the bot's chat model?"
-- "I have two decision models configured — which one is deciding?" / "决策模型使用原理是什么"
-- "How much free quota does <vendor> have?" / "<vendor> 的免费额度有多少" or any question about whether a model source is free to use.
+- "I have two decision models configured — which one is deciding?"
+- "How much free quota does <vendor> have?" or any question about whether a model source is free to use.
 - Any request to set up, switch, or remove a model source or a routing/extraction purpose.
 - Any request to plug a specific vendor model or endpoint (base URL + model name + path) into the decision model.
 

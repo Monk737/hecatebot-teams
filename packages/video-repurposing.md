@@ -69,7 +69,7 @@ routines:
     name: Weekly recording check
     agent: producer
     prompt: List recent projects and uploaded assets in Levea using list_projects and list_assets. Summarize any unedited recordings and propose a 3-clip vertical repurposing plan for the user's approval. Do not start renders until the user approves the plan.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 09:30

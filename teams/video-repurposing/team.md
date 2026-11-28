@@ -85,7 +85,7 @@ routines:
   - key: weekly-clip-batch
     name: Weekly recording check
     agent: producer
-    runOn: maus
+    runOn: hecate
     durationMinutes: 15
     enabledAfterInstall: false
     schedule:

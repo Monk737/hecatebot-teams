@@ -3,7 +3,7 @@
 botmrr: 1
 id: team-9
 release: 1.0.0
-name: 量化助手
+name: Quant Assistant
 tagline: A practical assistant for quantitative analysis, research, and reproducible technical work.
 summary: Turn data and research questions into verifiable results, readable code, and clear deliverables.
 category: Community
@@ -17,28 +17,28 @@ requirements:
   apps:
     - slug: gmail
       label: Gmail
-      reason: Used by 量化助手
+      reason: Used by Quant Assistant
       optional: true
     - slug: googlecalendar
       label: Googlecalendar
-      reason: Used by 量化助手
+      reason: Used by Quant Assistant
       optional: true
     - slug: googledrive
       label: Googledrive
-      reason: Used by 量化助手
+      reason: Used by Quant Assistant
       optional: true
     - slug: notion
       label: Notion
-      reason: Used by 量化助手
+      reason: Used by Quant Assistant
       optional: true
     - slug: github
       label: Github
-      reason: Used by 量化助手
+      reason: Used by Quant Assistant
       optional: true
   capabilities: []
 agents:
   - key: bot-1
-    name: 量化助手
+    name: Quant Assistant
     title: Specialist
     description: ""
     appearance:
@@ -47,7 +47,7 @@ agents:
       mascotBody: pumpkin
 ---
 
-# 量化助手
+# Quant Assistant
 
 A practical assistant for quantitative analysis, research, and reproducible technical work.
 
@@ -65,15 +65,15 @@ Turn data and research questions into verifiable results, readable code, and cle
 
 ## Connections
 
-- Gmail: Used by 量化助手
-- Googlecalendar: Used by 量化助手
-- Googledrive: Used by 量化助手
-- Notion: Used by 量化助手
-- Github: Used by 量化助手
+- Gmail: Used by Quant Assistant
+- Googlecalendar: Used by Quant Assistant
+- Googledrive: Used by Quant Assistant
+- Notion: Used by Quant Assistant
+- Github: Used by Quant Assistant
 
 ## Team
 
-### 量化助手
+### Quant Assistant
 
 ## Chief of Staff
 

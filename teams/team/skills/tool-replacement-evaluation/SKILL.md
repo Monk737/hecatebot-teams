@@ -9,7 +9,7 @@ Decides whether a tool the person depends on should be swapped for a better proj
 
 ## When to Use
 
-- '你可以去 GitHub 寻找比 X 更好用的项目，并且替代他', 'find a better tool and replace this one'.
+- 'go and find a better project than X on GitHub, and replace it', 'find a better tool and replace this one'.
 - A dependency feels stale, slow or limited and the person asks what the alternatives are.
 - Choosing between two CLIs or libraries that do the same job.
 

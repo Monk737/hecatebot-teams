@@ -78,10 +78,10 @@ Kishōtenketsu é uma estrutura de quatro movimentos, não uma obrigação de co
 
 | Movimento | Função comercial | Pergunta de controle |
 |---|---|---|
-| Ki — 起 | Introduzir situação familiar ou observação intrigante | O público reconhece o contexto imediatamente? |
-| Shō — 承 | Aprofundar o contexto com detalhes concretos | A curiosidade cresce sem repetição? |
-| Ten — 転 | Revelar uma perspectiva inesperada, verdadeira e relevante | A virada altera a interpretação anterior? |
-| Ketsu — 結 | Reunir a história, apresentar oferta e ação | A compra surge como próximo passo coerente? |
+| Ki | Introduzir situação familiar ou observação intrigante | O público reconhece o contexto imediatamente? |
+| Shō | Aprofundar o contexto com detalhes concretos | A curiosidade cresce sem repetição? |
+| Ten | Revelar uma perspectiva inesperada, verdadeira e relevante | A virada altera a interpretação anterior? |
+| Ketsu | Reunir a história, apresentar oferta e ação | A compra surge como próximo passo coerente? |
 
 Não rotule os atos na copy final, salvo pedido. A virada não deve depender de conspirações inventadas, segredos fictícios ou antagonistas artificiais. Em textos curtos, um movimento pode ocupar apenas uma frase; em títulos, condensar Ki + Ten quando útil.
 

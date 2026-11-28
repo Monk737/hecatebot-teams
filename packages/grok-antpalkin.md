@@ -90,7 +90,7 @@ routines:
     name: Pre-market session
     agent: pm
     prompt: Run the pre-market desk in paper mode on the approved watchlist. Tape reports overnight and pre-market action with timestamps, Quant reports signal health, Risk sets session limits and a max drawdown, and PM books paper orders one at a time with rationale and sign-off. End with a brief containing the simulated P&L and peak-to-close drawdown. Do not touch any real account, connection, or funds, and ask for a watchlist instead of inventing one.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 04:00

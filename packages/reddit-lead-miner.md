@@ -72,7 +72,7 @@ routines:
     name: Weekday lead scan
     agent: scout
     prompt: Search only the approved Reddit communities for recent conversations that match the saved ICP and problem signals. Return at most 15 qualified leads with source URL, date, quoted evidence, fit score, intent score, confidence, and recommended next step. Ask for missing ICP or community scope instead of running a broad scan. Do not post or message anyone.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 09:00

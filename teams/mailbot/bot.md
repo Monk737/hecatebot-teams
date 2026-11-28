@@ -36,7 +36,7 @@ routines:
       For both parts: never invent facts, credentials, IPs or completion status; use [square-bracket placeholders] where the owner must supply an answer. Never repeat passwords found in threads.
 
       REPORT: if you saved any drafts, start with 'DRAFTS READY' and list each on its own line: 'Email draft: <exact subject> (to <name>)' or 'Desk ticket #<number>: <exact subject> (to <name>)', plus one short line on what the reply says. If you checked both and nothing was new, report only 'NOTHING NEW'. If you could not check after 3 attempts, report 'ZOHO CHECK FAILED - ...'.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: interval
       everyMinutes: 5

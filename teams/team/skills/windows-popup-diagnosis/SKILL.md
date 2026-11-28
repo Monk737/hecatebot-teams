@@ -9,7 +9,7 @@ Identifies an unexplained window that keeps appearing on the person's Windows ma
 
 ## When to Use
 
-- '为什么经常弹出来这个东西', 'this black box keeps popping up', '帮我解决一下' with a screenshot of an unknown window or dialog.
+- 'why does this thing keep popping up', 'this black box keeps popping up', 'fix it for me' with a screenshot of an unknown window or dialog.
 - A window returns every time an app or the built-in browser is launched, even after the person closes it.
 - A background command window, terminal, or installer-permission dialog appears in front of the person repeatedly.
 

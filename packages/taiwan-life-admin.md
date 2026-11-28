@@ -65,7 +65,7 @@ routines:
     name: Morning commute scan
     agent: tianqi
     prompt: Check the user's saved area and stations against current CWA weather, rain information, YouBike availability, and the local garbage collection schedule. Return one short brief with today's weather, umbrella and commute guidance, bike availability near the saved stations, and tonight's garbage collection note or a clear statement that it could not be verified. Ask for the area or stations if they are not set. Do not message anyone else or change any settings.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: "07:30"

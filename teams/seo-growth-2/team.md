@@ -39,7 +39,7 @@ routines:
     name: Weekly search review
     agent: nova
     prompt: Review the newest search evidence available in the connected workspace. Identify material changes, the three highest-value actions for this week, the owner for each action, and how we will verify the result. Clearly distinguish observed data from estimates. If no current data is available, ask for it instead of inventing findings.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 09:00

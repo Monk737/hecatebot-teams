@@ -1,10 +1,10 @@
 # Colin
 
-软件开发助手
+Software Development Assistant
 
 ## Bot
 
-- **Colin — 软件开发助手**
+- **Colin — Software Development Assistant**
 
 ## Skills
 

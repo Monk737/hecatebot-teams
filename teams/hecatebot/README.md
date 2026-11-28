@@ -1,6 +1,6 @@
 # Social Card Studio
 
-Turns a price sheet into scroll-stopping 小红书 car cards.
+Turns a price sheet into scroll-stopping RedNote car cards.
 
 ## Bot
 

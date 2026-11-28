@@ -72,7 +72,7 @@ routines:
     name: Weekday follow-up review
     agent: keeper
     prompt: Review the approved sales mailbox and optional CRM scope for conversations where our team owes the next step. Exclude opted-out, closed, duplicate, automated, internal, and low-confidence threads. Return a prioritized review queue with owner, last meaningful exchange, promised next step, age, confidence, and a draft request for Nudge. Do not send or modify records.
-    runOn: maus
+    runOn: hecate
     schedule:
       type: daily
       time: 08:30

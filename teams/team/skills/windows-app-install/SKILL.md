@@ -9,11 +9,11 @@ Takes a Windows app from 'not installed' to a verified running service on the us
 
 ## When to Use
 
-- '帮我装一下 Docker / Git / 某个桌面软件', '帮我下', 'download and install it for me'.
+- 'install Docker / Git / some desktop app for me', 'download it for me', 'download and install it for me'.
 - A feature the user wants needs a desktop runtime that is missing (a private desktop that requires Docker Desktop, for example).
 - `winget` or a shell download fails and the user still expects the app installed.
-- '装到 D 盘', '把安装包放到 D 盘', or the user says the C: drive is short on space.
-- An app is already installed but the user wants a setting changed: '把 Docker 的数据盘挪到 D 盘', '打开开机自启'.
+- 'install it on the D: drive', 'put the installer on the D: drive', or the user says the C: drive is short on space.
+- An app is already installed but the user wants a setting changed: 'move Docker's data disk to D:', 'turn on start at login'.
 
 ## Procedure
 
@@ -22,7 +22,7 @@ Takes a Windows app from 'not installed' to a verified running service on the us
 3. Try the package manager: `winget install --id Docker.DockerDesktop -e --accept-package-agreements --accept-source-agreements` for Docker, or the matching publisher id for another app.
 4. If the package manager is unavailable or the shell has no outbound network (a quick probe such as `curl.exe -s -o NUL -w "%{http_code}" --max-time 20 https://www.baidu.com` returns `000`), download through the user's own browser instead of asking them to fetch it: `mcp__computer__launch_app` with `{session, urls: [official installer URL]}`. Keep one session id for the whole install.
 5. Poll the download instead of sleeping blind: list `"$env:USERPROFILE\Downloads"` sorted by `LastWriteTime`, and treat a `*.crdownload` file or a size that is still changing as not finished. When the user wants the installer on D:, move the finished file with `Move-Item` to `D:\Downloads` and report the final path and size.
-6. Run the installer silently and wait for it: `Start-Process -FilePath $exe -ArgumentList 'install','--quiet','--accept-license' -Wait`. Tell the user a UAC prompt will appear and that they must click 是.
+6. Run the installer silently and wait for it: `Start-Process -FilePath $exe -ArgumentList 'install','--quiet','--accept-license' -Wait`. Tell the user a UAC prompt will appear and that they must click Yes.
 7. Launch the app through a wrapper that restores the complete Windows environment. Write a small `.ps1` that sets `$env:SystemDrive='C:'`, `$env:SystemRoot='C:\Windows'`, `$env:windir='C:\Windows'`, `$env:ALLUSERSPROFILE='C:\ProgramData'`, `$env:ProgramData='C:\ProgramData'`, `$env:ProgramFiles`, `${env:ProgramFiles(x86)}` and `$env:CommonProgramFiles`, then `Start-Process` the app's exe; start it with `mcp__computer__launch_app` passing `additional_arguments` of `-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File <wrapper.ps1>`. Confirm the process appears with `Get-Process`.
 8. For a long first start (engine boot, image build), keep the work in a hidden script that appends to a log and poll that log with `Get-Content` in bounded 20-45 second checks; do not block one call for minutes.
 9. If a required Windows service is stopped (Docker's is `com.docker.service`), start it elevated: `Start-Process powershell -Verb RunAs -ArgumentList '-Command','Set-Service com.docker.service -StartupType Automatic; Start-Service com.docker.service'`, ask the user to approve UAC, then relaunch the app.
@@ -34,7 +34,7 @@ Takes a Windows app from 'not installed' to a verified running service on the us
 
 ## Pitfalls
 
-- Do not hand the user manual download-and-install steps before trying the browser route; '帮我下' means drive it yourself through `launch_app`.
+- Do not hand the user manual download-and-install steps before trying the browser route; 'download it for me' means drive it yourself through `launch_app`.
 - A `.crdownload` file or a growing byte size is an unfinished download; confirm the final filename and size before installing.
 - 'Known folder' or ProgramData-not-found errors at launch mean the starting process environment is missing `SystemDrive`/`ALLUSERSPROFILE`/`ProgramData`, not that the install is corrupt; relaunch through the env-restoring wrapper before resetting, repairing or reinstalling.
 - First-run engines need time: poll `docker info` in short bounded checks of 15-20 seconds rather than one long loop, because the harness interrupts long blocking steps.
