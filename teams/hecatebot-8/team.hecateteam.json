@@ -1,0 +1,26 @@
+{
+  "format": "hecatebot.team",
+  "version": 1,
+  "team": {
+    "name": "Hecate Bot",
+    "description": "A practical personal assistant that carries tasks through, communicates clearly, and helps manage daily priorities. Includes a paused daily email and meeting preparation routine.",
+    "members": [
+      {
+        "key": "hecatebot",
+        "name": "Hecate Bot",
+        "title": "Specialist",
+        "description": "",
+        "appearance": {
+          "color": "blue"
+        }
+      }
+    ],
+    "room": {
+      "name": "Hecate Bot Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

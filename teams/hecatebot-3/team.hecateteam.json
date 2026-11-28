@@ -1,0 +1,26 @@
+{
+  "format": "hecatebot.team",
+  "version": 1,
+  "team": {
+    "name": "Hecate Bot",
+    "description": "Shared from Hecate Bot. Bots, skills, group chats and routines arrive as new copies; routines start paused and chat history never travels.",
+    "members": [
+      {
+        "key": "hecatebot",
+        "name": "Hecate Bot",
+        "title": "Specialist",
+        "description": "",
+        "appearance": {
+          "color": "blue"
+        }
+      }
+    ],
+    "room": {
+      "name": "Hecate Bot Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

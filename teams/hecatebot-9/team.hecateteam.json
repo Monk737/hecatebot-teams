@@ -1,0 +1,26 @@
+{
+  "format": "hecatebot.team",
+  "version": 1,
+  "team": {
+    "name": "Hecate Bot",
+    "description": "Manage daily priorities, coordinate specialist bots, and set up helpful automations without copying anyone's accounts or history.",
+    "members": [
+      {
+        "key": "hecatebot",
+        "name": "Hecate Bot",
+        "title": "Specialist",
+        "description": "",
+        "appearance": {
+          "color": "blue"
+        }
+      }
+    ],
+    "room": {
+      "name": "Hecate Bot Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}

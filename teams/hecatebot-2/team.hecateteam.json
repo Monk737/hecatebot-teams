@@ -1,0 +1,26 @@
+{
+  "format": "hecatebot.team",
+  "version": 1,
+  "team": {
+    "name": "Hecate Bot",
+    "description": "A single point of contact for everything in Hecate Bot. It answers how the app works with plain steps, sets up bots, apps and automations, supervises a team of specialists, and returns one concise consolidated answer.",
+    "members": [
+      {
+        "key": "hecatebot",
+        "name": "Hecate Bot",
+        "title": "Chief of Staff",
+        "description": "The person's single point of contact inside Hecate Bot. It knows the app, sets up bots, apps and automations, supervises the team, and gives one clear answer.",
+        "appearance": {
+          "color": "blue"
+        }
+      }
+    ],
+    "room": {
+      "name": "Hecate Bot Room",
+      "bulletin": "",
+      "defaultResponder": {
+        "kind": "mentions"
+      }
+    }
+  }
+}
